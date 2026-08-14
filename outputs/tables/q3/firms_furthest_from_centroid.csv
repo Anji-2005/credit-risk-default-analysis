@@ -1,0 +1,7 @@
+cluster,cluster_name,company_cin,company_name,distance_to_centroid,total_reported_amount,mean_quarter_amount,quarters_present,unique_creditors_lifetime,maximum_creditor_count,amount_trend_slope,bg_dummy
+0,"Lower-amount, shorter-history, narrow-creditor firms",L15421TN1960PLC004310,KOTHARI SUGARS & CHEMICALS LTD.,6.731316890556725,0.0,0.0,28,1,1,0.0,1
+0,"Lower-amount, shorter-history, narrow-creditor firms",L24200MH1986PLC039836,GANESH BENZOPLAST LTD.,6.731316890556725,0.0,0.0,28,1,1,0.0,1
+0,"Lower-amount, shorter-history, narrow-creditor firms",U24231GJ1988PLC010699,MAAN PHARMACEUTICALS LTD.,6.220636960221818,0.0,0.0,7,1,1,0.0,0
+1,"Higher-amount, persistent, multi-creditor, rising firms",L51909GJ1995PLC024874,VISHAL EXPORTS OVERSEAS LTD.,6.6023335769187135,1323180.68,52927.227199999994,25,17,14,0.04714812086665802,0
+1,"Higher-amount, persistent, multi-creditor, rising firms",L18100TG1990PLC010973,VIJAY TEXTILES LTD.,5.9180917155007435,74607.0,18651.75,4,2,2,0.8267369641989072,0
+1,"Higher-amount, persistent, multi-creditor, rising firms",U24220MH1986PLC038618,CALYX CHEMICALS & PHARMACEUTICALS LTD.,5.151740268992318,1757159.9300000002,73214.99708333334,24,14,13,0.05510574308666872,0

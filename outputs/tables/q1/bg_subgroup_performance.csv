@@ -1,0 +1,3 @@
+bg_dummy,group,number_of_firms,actual_positive_cases,accuracy,precision,recall,f1_score,roc_auc
+0,Standalone Firms,116,2,0.5689655172413793,0.02,0.5,0.038461538461538464,0.3815789473684211
+1,Business-Group Firms,36,1,0.3611111111111111,0.041666666666666664,1.0,0.08,0.7714285714285715

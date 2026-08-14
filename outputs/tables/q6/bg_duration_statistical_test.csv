@@ -1,0 +1,2 @@
+test,bg_firms,standalone_firms,u_statistic,p_value,rank_biserial_effect_size_bg_vs_standalone,censoring_ignored
+Two-sided Mann–Whitney U,184,641,62702.5,0.18950564303279038,0.06325883470121418,True

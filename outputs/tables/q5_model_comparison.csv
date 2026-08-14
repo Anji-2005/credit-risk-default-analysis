@@ -1,0 +1,7 @@
+model,unit,firm_fixed_effects,quarter_fixed_effects,creditor_fixed_effects,clustered_by_firm,n_obs,r_squared,adjusted_r_squared,key_term,key_coefficient,key_std_error,key_p_value
+Model 1: Baseline,company-quarter,False,False,False,False,8175,0.2804039004696751,0.2802277878657764,creditor_count,0.6963722162133308,0.01854133106506545,1.049608116269154e-308
+Model 2: Time FE,company-quarter,False,True,False,False,8175,0.3190260786206154,0.3166014937562812,creditor_count,0.6774687870413041,0.017560347373088786,0.0
+Model 3: Firm FE,company-quarter,True,False,False,False,8175,0.9388542897761375,0.9319900618628586,creditor_count,0.561285791190518,0.01840845625730007,3.46674230652924e-204
+Model 4: Firm + Time FE,company-quarter,True,True,False,True,8175,0.9619756612562804,0.9575510864666534,creditor_count,0.4734555851803708,0.04175807679847321,8.50079248026416e-30
+Model 5: Creditor + Time FE,company-creditor-quarter,False,True,True,True,13565,0.20645674786994106,0.20251754672207756,bg_dummy,0.4954859612753492,0.1886704870412361,0.008634470181042816
+Model 6: Firm + Time + Creditor FE,company-creditor-quarter,True,True,True,True,13565,0.8364023360860839,0.8249140986801043,creditor effects relative to STATE BANK OF INDIA,,,

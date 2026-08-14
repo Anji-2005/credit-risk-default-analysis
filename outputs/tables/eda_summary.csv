@@ -1,0 +1,12 @@
+Metric,Value
+Total Records,13565
+Unique Companies,825
+Unique CINs,825
+Unique Creditors,40
+Total Default Amount,197529521.25
+Mean Default Amount,14561.704478437154
+Median Default Amount,3337.77
+Minimum Default Amount,0.0
+Maximum Default Amount,1889581.35
+Earliest Quarter,2017-03-30 00:00:00
+Latest Quarter,2023-12-29 00:00:00

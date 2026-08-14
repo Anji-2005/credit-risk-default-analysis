@@ -1,0 +1,26 @@
+method_a,method_b,intersection_records,union_records,jaccard_overlap
+Retrospective consensus,Retrospective consensus,279,279,1.0
+Retrospective consensus,Sequential z,113,620,0.18225806451612903
+Retrospective consensus,Sequential robust,196,741,0.26450742240215924
+Retrospective consensus,Sudden change,36,552,0.06521739130434782
+Retrospective consensus,Isolation Forest,110,1343,0.08190618019359643
+Sequential z,Retrospective consensus,113,620,0.18225806451612903
+Sequential z,Sequential z,454,454,1.0
+Sequential z,Sequential robust,196,916,0.21397379912663755
+Sequential z,Sudden change,131,632,0.20727848101265822
+Sequential z,Isolation Forest,243,1385,0.17545126353790613
+Sequential robust,Retrospective consensus,196,741,0.26450742240215924
+Sequential robust,Sequential z,196,916,0.21397379912663755
+Sequential robust,Sequential robust,658,658,1.0
+Sequential robust,Sudden change,68,899,0.07563959955506118
+Sequential robust,Isolation Forest,307,1525,0.20131147540983607
+Sudden change,Retrospective consensus,36,552,0.06521739130434782
+Sudden change,Sequential z,131,632,0.20727848101265822
+Sudden change,Sequential robust,68,899,0.07563959955506118
+Sudden change,Sudden change,309,309,1.0
+Sudden change,Isolation Forest,202,1281,0.15768930523028885
+Isolation Forest,Retrospective consensus,110,1343,0.08190618019359643
+Isolation Forest,Sequential z,243,1385,0.17545126353790613
+Isolation Forest,Sequential robust,307,1525,0.20131147540983607
+Isolation Forest,Sudden change,202,1281,0.15768930523028885
+Isolation Forest,Isolation Forest,1174,1174,1.0

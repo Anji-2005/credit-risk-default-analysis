@@ -1,0 +1,6 @@
+stage,firm_count
+All firms,825
+At least two observed quarters,722
+Excluded: fewer than two observed quarters,103
+Excluded: under four possible quarters after anchor,6
+Final primary modelling sample,716

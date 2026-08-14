@@ -1,0 +1,4 @@
+isolation_threshold_definition,anomaly_strength_threshold,flagged_records,flagged_share_of_all_records_pct,overlap_with_rule_based_count,share_of_isolation_flags_also_rule_based_pct,jaccard_with_rule_based,combined_anomaly_records,high_confidence_records
+Automatic decision boundary,0.0,1174,14.360856269113151,735,62.606473594548554,0.3675,2000,826
+Top 5% anomaly strength,0.10634053509799968,409,5.003058103975535,231,56.479217603911984,0.13283496262219666,1739,441
+Top 10% anomaly strength,0.061172283474599465,819,10.01834862385321,524,63.98046398046398,0.2823275862068966,1856,678

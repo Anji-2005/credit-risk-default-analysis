@@ -1,0 +1,9 @@
+model,feature_set,mae,rmse,r_squared
+Dummy Regressor,Early characteristics only,5.95,6.860625468438124,-1.840966484801247
+Linear Regression,Early characteristics only,6.564150994499022,7.707822175254628,-2.5859320941179034
+Decision Tree,Early characteristics only,6.701142934707452,7.883308581390506,-2.7510749465542372
+Random Forest,Early characteristics only,6.742588265513803,7.852296786509075,-2.7216206234806717
+Dummy Regressor,Early characteristics + available follow-up,5.95,6.860625468438124,-1.840966484801247
+Linear Regression,Early characteristics + available follow-up,3.1388198934954867,4.1574495100074085,-0.04326023772760634
+Decision Tree,Early characteristics + available follow-up,4.954386129776954,5.936564929147097,-1.1272039567840335
+Random Forest,Early characteristics + available follow-up,5.114626192762043,6.1011572149919635,-1.2467932996079774

@@ -1,0 +1,5 @@
+early_creditor_group,firm_count,median_observed_duration,median_remaining_duration,mean_remaining_duration
+1 creditor,573,9.0,8.0,10.354275741710296
+>1 to 2,91,12.0,11.0,11.56043956043956
+>2 to 3,25,17.0,16.0,15.44
+>3 creditors,27,17.0,12.0,14.25925925925926

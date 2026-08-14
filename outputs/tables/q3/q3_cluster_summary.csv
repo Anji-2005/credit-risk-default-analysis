@@ -1,0 +1,3 @@
+cluster,cluster_name,firm_count,sample_share_pct,median_total_reported_amount,median_mean_quarter_amount,median_quarters_present,median_unique_creditors,median_amount_trend_slope,BG_share_pct
+0,"Lower-amount, shorter-history, narrow-creditor firms",500,73.52941176470588,18711.53,2121.165555555556,9.0,1.0,6.79952953274962e-17,16.6
+1,"Higher-amount, persistent, multi-creditor, rising firms",180,26.470588235294116,301202.865,26611.928944444444,15.0,4.0,0.0969945496222469,38.88888888888889

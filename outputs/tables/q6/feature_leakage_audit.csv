@@ -1,0 +1,6 @@
+feature,latest_information_used,uses_information_after_prediction_anchor
+log_starting_amount,first observed quarter,False
+early_amount_change_thousands,second observed quarter,False
+early_mean_creditor_count,second observed quarter,False
+early_creditor_change,second observed quarter,False
+bg_dummy,time-invariant firm label,False

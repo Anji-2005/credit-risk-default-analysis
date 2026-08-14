@@ -1,0 +1,3 @@
+group,bg_dummy,test_firms,mae,rmse,r_squared,model
+Standalone,0,173,6.633873756742346,7.790474113669289,-3.123838772729073,Linear Regression
+Business group,1,47,6.307511890922536,7.395639535235299,-1.4967417022341305,Linear Regression

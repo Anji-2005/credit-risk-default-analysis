@@ -1,0 +1,3 @@
+cluster,log_total_reported_amount,log_mean_quarter_amount,quarters_present,unique_creditors_lifetime,amount_trend_slope,cluster_name
+0,-0.4163693013192277,-0.39724304565080154,-0.18923269787812677,-0.39770745790585726,-0.21829978672435146,"Lower-amount, shorter-history, narrow-creditor firms"
+1,1.1565813925534114,1.1034529045855601,0.5256463829947967,1.1047429386273782,0.6063882964565315,"Higher-amount, persistent, multi-creditor, rising firms"

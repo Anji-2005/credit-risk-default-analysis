@@ -1,0 +1,5 @@
+starting_amount_quartile,firm_count,median_starting_amount,median_remaining_duration,mean_remaining_duration
+Q1: lowest,179,389.0,9.0,11.156424581005586
+Q2,179,1504.0,8.0,9.810055865921788
+Q3,179,4301.46,9.0,10.8268156424581
+Q4: highest,179,16310.3,11.0,11.53631284916201

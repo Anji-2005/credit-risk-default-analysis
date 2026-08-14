@@ -1,0 +1,3 @@
+minimum_possible_followup_quarters,n_obs,median_remaining_duration,log_starting_amount_coefficient,early_mean_creditor_count_coefficient,bg_coefficient,temporal_cutoff,test_firms,linear_regression_test_mae
+4,716,9.0,-0.14938375706595539,0.6007656806736109,1.5123870802468387,2019-09-28,220,6.564150994499022
+6,700,9.0,-0.15165426400492257,0.6018675438445238,1.5437569563140112,2019-09-28,204,6.208087129666811

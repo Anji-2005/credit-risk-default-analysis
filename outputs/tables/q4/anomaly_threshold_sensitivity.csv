@@ -1,0 +1,7 @@
+method,threshold,scorable_records,flagged_records,flagged_share_of_scorable_pct
+Sequential z-score,2.5,3730,643,17.238605898123325
+Sequential z-score,3.0,3730,454,12.171581769436997
+Sequential z-score,3.5,3730,348,9.32975871313673
+Sequential robust modified z-score,3.0,1845,702,38.048780487804876
+Sequential robust modified z-score,3.5,1845,658,35.66395663956639
+Sequential robust modified z-score,4.0,1845,619,33.550135501355015

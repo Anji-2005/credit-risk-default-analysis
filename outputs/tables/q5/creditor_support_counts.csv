@@ -1,0 +1,41 @@
+creditor_code,creditor_name,record_count,unique_firms,meets_interpretation_support,support_rule
+236328,STATE BANK OF INDIA,2518,256,True,>=30 records and >=10 firms
+183861,PUNJAB NATIONAL BANK,1239,149,True,>=30 records and >=10 firms
+100283,IDBI BANK LIMITED,1098,99,True,>=30 records and >=10 firms
+30153,BANK OF MAHARASHTRA,894,92,True,>=30 records and >=10 firms
+30136,BANK OF BARODA,801,101,True,>=30 records and >=10 firms
+41860,CANARA BANK,690,53,True,>=30 records and >=10 firms
+256066,AXIS BANK LTD,629,67,True,>=30 records and >=10 firms
+96379,ICICI BANK LIMITED,613,75,True,>=30 records and >=10 firms
+256249,UCO BANK,609,63,True,>=30 records and >=10 firms
+257360,UNION BANK OF INDIA,543,84,True,>=30 records and >=10 firms
+30148,BANK OF INDIA,481,67,True,>=30 records and >=10 firms
+98918,INDIAN OVERSEAS BANK,392,48,True,>=30 records and >=10 firms
+164888,ORIENTAL BANK OF COMMERCE (MERGED WITH PNB),382,60,True,>=30 records and >=10 firms
+51380,CORPORATION BANK (MERGED WITH UNION BANK),348,52,True,>=30 records and >=10 firms
+43461,CENTRAL BANK OF INDIA,303,32,True,>=30 records and >=10 firms
+183764,PUNJAB & SIND BANK,220,18,True,>=30 records and >=10 firms
+11019,ALLAHABAD BANK (MERGED WITH INDIAN BANK),209,41,True,>=30 records and >=10 firms
+88297,HDFC BANK LIMITED,199,20,True,>=30 records and >=10 firms
+122573,KOTAK MAHINDRA BANK,188,23,True,>=30 records and >=10 firms
+107160,THE JAMMU AND KASHMIR BANK LIMITED,169,13,True,>=30 records and >=10 firms
+15214,ANDHRA BANK (MERGED WITH UNION BANK),164,23,True,>=30 records and >=10 firms
+59594,DHANLAXMI BANK LIMITED,112,10,True,>=30 records and >=10 firms
+245437,SYNDICATE BANK (MERGED WITH CANARA BANK),100,12,True,>=30 records and >=10 firms
+100224,INDUSIND BANK LTD.,90,10,True,>=30 records and >=10 firms
+58319,DENA  BANK (MERGED WITH BOB),89,20,True,>=30 records and >=10 firms
+98668,INDIAN BANK,72,17,True,>=30 records and >=10 firms
+354608,YES BANK LIMITED,70,17,True,>=30 records and >=10 firms
+231715,THE SOUTH INDIAN BANK LIMITED,68,7,False,>=30 records and >=10 firms
+266114,VIJAYA BANK (MERGED WITH BOB),55,13,True,>=30 records and >=10 firms
+117648,KARUR VYSYA BANK LTD.,53,8,False,>=30 records and >=10 firms
+257827,UNITED BANK OF INDIA (MERGED WITH PNB),50,9,False,>=30 records and >=10 firms
+117230,KARNATAKA BANK LTD.,31,3,False,>=30 records and >=10 firms
+247206,TAMILNAD MERCANTILE BANK LIMITED,31,2,False,>=30 records and >=10 firms
+236327,STATE BANK OF HYDERABAD (MERGED WITH SBI),18,18,False,>=30 records and >=10 firms
+48177,CITY UNION BANK LTD.,10,2,False,>=30 records and >=10 firms
+236339,STATE BANK OF TRAVANCORE (MERGED WITH SBI),6,6,False,>=30 records and >=10 firms
+512651,IDFC FIRST BANK LIMITED,6,3,False,>=30 records and >=10 firms
+236326,STATE BANK OF BIKANER & JAIPUR (MERGED WITH SBI),5,5,False,>=30 records and >=10 firms
+236335,STATE BANK OF MYSORE (MERGED WITH SBI),5,5,False,>=30 records and >=10 firms
+236336,STATE BANK OF PATIALA (MERGED WITH SBI),5,5,False,>=30 records and >=10 firms

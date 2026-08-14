@@ -1,0 +1,11 @@
+check,value
+company-quarter rows,8175
+unique firms,825
+calendar quarters,28
+duplicate company-quarter keys,0
+missing required values,0
+negative reported amounts,0
+negative creditor counts,0
+firms with varying BG_Dummy,0
+firm-summary rows,825
+duplicate firm-summary keys,0

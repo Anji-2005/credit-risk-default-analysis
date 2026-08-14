@@ -1,0 +1,2 @@
+observation_count,mean_raw_amount,median_raw_amount,mean_log_amount,median_log_amount,std_log_amount,minimum_raw_amount,maximum_raw_amount,minimum_log_amount,maximum_log_amount
+8175,24162.63256880734,3563.04,8.13751763873803,8.178650011872275,2.004790220497385,0.0,2225686.4400000004,0.0,14.615576387661363

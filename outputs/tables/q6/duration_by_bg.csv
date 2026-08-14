@@ -1,0 +1,3 @@
+bg_dummy,firm_count,mean_observed_duration_quarters,median_observed_duration_quarters,q25_observed_duration_quarters,q75_observed_duration_quarters,mean_quarters_present,median_quarters_present,mean_appearance_density,strict_censoring_rate,broader_censoring_rate,group_label
+0,641,10.33229329173167,9.0,4.0,16.0,9.705148205928237,9.0,0.9686462586385549,0.057722308892355696,0.057722308892355696,Standalone
+1,184,11.418478260869565,9.0,5.0,18.0,10.619565217391305,9.0,0.9606807418737019,0.2554347826086957,0.2554347826086957,Business group

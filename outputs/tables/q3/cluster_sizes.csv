@@ -1,0 +1,3 @@
+cluster,firms,share_pct,cluster_size,cluster_share_percentage,cluster_name
+0,500,73.52941176470588,500,73.52941176470588,"Lower-amount, shorter-history, narrow-creditor firms"
+1,180,26.470588235294116,180,26.470588235294116,"Higher-amount, persistent, multi-creditor, rising firms"

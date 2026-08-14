@@ -1,0 +1,16 @@
+metric,value
+Eligible firms,706.0
+Firms with creditor-set growth,121.0
+Creditor-set growth prevalence,0.17138810198300283
+Mean new creditor count,0.254957507082153
+Median new creditor count,0.0
+Maximum new creditor count,6.0
+Share with 0 new creditors,0.8286118980169972
+Share with 1 new creditor,0.12322946175637393
+Share with 2 new creditors,0.028328611898016998
+Share with 3+ new creditors,0.019830028328611898
+Mean early creditor count,1.434844192634561
+Median early creditor count,1.0
+Mean future creditor count,1.5410764872521245
+Median future creditor count,1.0
+Early/future creditor-count correlation,0.7908178643777098

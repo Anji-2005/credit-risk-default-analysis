@@ -1,0 +1,3 @@
+bg_dummy,record_count,combined_anomaly_count,high_confidence_anomaly_count,amount_level_anomaly_count,amount_change_anomaly_count,combined_anomaly_rate,high_confidence_anomaly_rate,amount_level_anomaly_rate,amount_change_anomaly_rate,group_label
+0,6221,1325,501,932,272,0.21298826555216202,0.08053367625783636,0.1498151422600868,0.043722874135991,Standalone
+1,1954,675,325,384,127,0.34544524053224157,0.16632548618219037,0.19651995905834185,0.06499488229273286,Business group

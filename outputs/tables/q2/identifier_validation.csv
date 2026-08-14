@@ -1,0 +1,6 @@
+check,value
+Unique company CINs,825
+Unique creditor codes,40
+Company CINs mapping to multiple company names,0
+Creditor codes mapping to multiple creditor names,0
+Firms with varying BG_Dummy,0

@@ -1,0 +1,7 @@
+comparison,group,measure,value,p_value
+All firms: calendar span vs quarters present,All firms,Pearson correlation,0.947123055799394,0.0
+All firms: calendar span vs quarters present,All firms,Spearman correlation,0.9695942214731086,0.0
+BG comparison under alternative definitions,Standalone,Median calendar span,9.0,
+BG comparison under alternative definitions,Standalone,Median quarters present,9.0,
+BG comparison under alternative definitions,Business group,Median calendar span,9.0,
+BG comparison under alternative definitions,Business group,Median quarters present,9.0,

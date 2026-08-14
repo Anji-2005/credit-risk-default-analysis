@@ -1,0 +1,2 @@
+comparison,n_clusters,adjusted_rand_index,kmeans_cluster_sizes,ward_cluster_sizes
+Primary K-Means vs Ward hierarchical,2,0.49433855370656593,180 | 500,93 | 587

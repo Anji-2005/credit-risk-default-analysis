@@ -1,0 +1,8 @@
+finding,model,coefficient,approx_percent_effect,std_error,p_value,significant_at_5pct,interpretation
+BG descriptive mean-log difference,Unadjusted descriptive comparison,0.8622485955717565,136.8480465142781,,,,BG observations have a higher mean log reported amount descriptively.
+Creditor-count association,Model 1: Baseline,0.6963722162133308,100.64604833517998,0.01854133106506545,1.049608116269154e-308,True,"One additional observed creditor is associated with a larger reported amount, conditional on model controls."
+Creditor-count association,Model 2: Time FE,0.6774687870413041,96.88877453597131,0.017560347373088786,0.0,True,"One additional observed creditor is associated with a larger reported amount, conditional on model controls."
+Creditor-count association,Model 3: Firm FE,0.561285791190518,75.29249473524318,0.01840845625730007,3.46674230652924e-204,True,"One additional observed creditor is associated with a larger reported amount, conditional on model controls."
+Creditor-count association,Model 4: Firm + Time FE,0.4734555851803708,60.55326732736437,0.04175807679847321,8.50079248026416e-30,True,"One additional observed creditor is associated with a larger reported amount, conditional on model controls."
+BG association,Model 2: Time FE,0.5104787799626201,66.60886938999796,0.05436846146672527,6.043213867921485e-21,True,BG status is associated with a larger reported amount where it is separately identifiable.
+BG association,Model 5: Creditor + Time FE,0.4954859612753492,64.12956514135743,0.1886704870412361,0.008634470181042816,True,BG status is associated with a larger reported amount where it is separately identifiable.

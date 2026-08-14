@@ -1,0 +1,5 @@
+history_requirement,firm_count,share_of_firms_pct
+Exactly 1 observed quarter,103,12.484848484848484
+Exactly 2 observed quarters,42,5.090909090909091
+At least 3 observed quarters,680,82.42424242424242
+At least 4 observed quarters,655,79.39393939393939

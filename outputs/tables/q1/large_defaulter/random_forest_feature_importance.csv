@@ -1,0 +1,15 @@
+feature,importance
+second_quarter_amount,0.21307621254031636
+log_second_quarter_amount,0.2035892335381037
+early_mean_amount,0.13558529537574598
+early_max_amount,0.1334582814015118
+log_early_mean_amount,0.12835098866357889
+log_starting_amount,0.08468791870431276
+starting_amount,0.06409265535037567
+second_quarter_creditors,0.009986059858628531
+early_amount_change,0.008281030486492346
+bg_dummy,0.0054861263180382355
+early_amount_growth_rate,0.004269557256900903
+maximum_early_creditors,0.0035850690227206194
+early_creditor_change,0.002920710403724391
+starting_creditors,0.0026308610795497136

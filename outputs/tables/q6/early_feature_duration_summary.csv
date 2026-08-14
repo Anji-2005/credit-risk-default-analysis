@@ -1,0 +1,14 @@
+dimension,group,firm_count,mean_remaining_duration,median_remaining_duration
+Starting amount quartile,Q1: lowest,179,11.156424581005586,9.0
+Starting amount quartile,Q2,179,9.810055865921788,8.0
+Starting amount quartile,Q3,179,10.8268156424581,9.0
+Starting amount quartile,Q4: highest,179,11.53631284916201,11.0
+Early mean creditor count,1 creditor,573,10.354275741710296,8.0
+Early mean creditor count,>1 to 2,91,11.56043956043956,11.0
+Early mean creditor count,>2 to 3,25,15.44,16.0
+Early mean creditor count,>3 creditors,27,14.25925925925926,12.0
+Early amount-change direction,Decrease,43,11.488372093023257,11.0
+Early amount-change direction,Increase,98,9.428571428571429,6.5
+Early amount-change direction,No change,575,11.022608695652174,9.0
+BG status,Business group,160,11.91875,11.0
+BG status,Standalone,556,10.51978417266187,8.0

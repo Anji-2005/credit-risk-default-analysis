@@ -1,0 +1,3 @@
+bg_dummy,group,number_of_firms,creditor_set_growth_prevalence,mean_new_creditor_count,median_new_creditor_count,mean_early_creditor_count,median_early_creditor_count,mean_future_creditor_count
+0,Standalone Firms,551,0.14156079854809436,0.2014519056261343,0.0,1.3956442831215972,1.0,1.442831215970962
+1,Business-Group Firms,155,0.27741935483870966,0.44516129032258067,0.0,1.5741935483870968,1.0,1.8903225806451613

@@ -1,0 +1,3 @@
+definition,training_positive_cases,training_positive_prevalence,testing_positive_cases,testing_positive_prevalence,model_run,status,f1_score,roc_auc,pr_auc
+At least 1 new creditor (primary),96,0.1935483870967742,25,0.11904761904761904,True,Primary Logistic Regression,0.2736842105263158,0.6559999999999999,0.18700070341699027
+At least 2 new creditors (strict),27,0.05443548387096774,7,0.03333333333333333,False,Not fitted: fewer than 10 positive test cases,,,

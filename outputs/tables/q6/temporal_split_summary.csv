@@ -1,0 +1,2 @@
+cutoff_date,training_start,training_end,testing_start,testing_end,training_firms,testing_firms,training_target_median,testing_target_median
+2019-09-28,2017-06-29,2019-09-28,2019-12-29,2023-03-29,496,220,12.0,6.0

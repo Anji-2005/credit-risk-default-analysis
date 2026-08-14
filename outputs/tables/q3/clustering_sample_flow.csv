@@ -1,0 +1,4 @@
+stage,firms,share_of_initial_pct
+Initial firms,825,100.0
+Excluded: fewer than 3 observed quarters,145,17.575757575757574
+Retained for clustering,680,82.42424242424242

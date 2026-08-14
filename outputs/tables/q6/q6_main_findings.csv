@@ -1,0 +1,12 @@
+finding,value,comparison,model,estimate,p_value,interpretation
+Overall median observed duration,9.0,All firms,Descriptive,,,Median inclusive calendar-quarter span in the observed default file.
+Overall mean observed duration,10.574545454545454,All firms,Descriptive,,,Mean inclusive calendar-quarter span in the observed default file.
+BG median duration,9.0,Business-group firms,Descriptive,,0.18950564303279038,Observed median; Mann–Whitney comparison ignores censoring.
+Standalone median duration,9.0,Standalone firms,Descriptive,,0.18950564303279038,Observed median; Mann–Whitney comparison ignores censoring.
+BG versus standalone median difference,0.0,BG minus standalone median quarters,Descriptive,0.06325883470121418,0.18950564303279038,Observed-span difference; rank-biserial estimate and test ignore censoring.
+Starting amount association,,Per one-unit increase in log1p starting amount,Model 1,-0.14938375706595539,0.3504352598585917,Associated additional observed quarters after controls.
+Early creditor-count association,,One additional early mean creditor,Model 1,0.6007656806736109,0.06655193963785488,Associated additional observed quarters after controls.
+BG regression association,,BG versus standalone,Model 1,1.5123870802468387,0.02231269034616714,Association is sensitive to excluding potentially censored firms.
+Lowest-MAE predictive model overall,5.95,Best substantive MAE 6.564,Dummy Regressor,-1.840966484801247,,The baseline outperforming all early-feature models indicates weak incremental prediction.
+Best substantive predictive model,6.564150994499022,Dummy MAE 5.950,Linear Regression,-2.5859320941179034,,Chronological-test MAE; early characteristics only.
+Censoring sensitivity of BG coefficient,-0.8534818637404544,All-firm Model 1 coefficient 1.512,Exclude strict potentially censored,-0.8534818637404544,0.18418789773030708,A sign change indicates material censoring sensitivity.

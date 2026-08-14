@@ -1,0 +1,5 @@
+model,feature_set,train_firms,test_firms,mae,rmse,r_squared
+Dummy Regressor,Early characteristics only,496,220,5.95,6.860625468438124,-1.840966484801247
+Linear Regression,Early characteristics only,496,220,6.564150994499022,7.707822175254628,-2.5859320941179034
+Decision Tree,Early characteristics only,496,220,6.701142934707452,7.883308581390506,-2.7510749465542372
+Random Forest,Early characteristics only,496,220,6.742588265513803,7.852296786509074,-2.7216206234806712
